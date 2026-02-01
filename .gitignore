@@ -1,0 +1,18 @@
+# Python virtual environments
+local-venv/
+remote-venv/
+
+# macOS metadata files
+.DS_Store
+._*
+
+# Data and Models (Large files)
+# data_raw/
+# data_processed/
+# models/
+experiments/
+
+# Other potential temporary files
+*.log
+__pycache__/
+*.pyc
